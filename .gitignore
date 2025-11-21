@@ -1,0 +1,11 @@
+//.gitignore
+
+node_modules/
+allure-results/
+allure-report/
+test/screenshots/
+*.log
+.DS_Store
+*.tmp
+*.png
+*.jpg
